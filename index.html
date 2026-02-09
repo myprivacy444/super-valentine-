@@ -1,0 +1,25 @@
+<script>
+function sayYes(){
+  const r = document.getElementById("result");
+  r.style.display = "block";
+  r.innerHTML = `
+    <h2>Yaaay!!! 🌸💐</h2>
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" style="width:250px;border-radius:15px;">
+    <div>
+      <span class="emoji">💖</span>
+      <span class="emoji">💘</span>
+      <span class="emoji">😍</span>
+      <span class="emoji">❤️</span>
+    </div>
+  `;
+}
+
+function sayNo(){
+  const r = document.getElementById("result");
+  r.style.display = "block";
+  r.innerHTML = `
+    <h2>🫩 Oh nooo…</h2>
+    <p>That’s okay… I’ll just ask again tomorrow 😌💖</p>
+  `;
+}
+</script>
